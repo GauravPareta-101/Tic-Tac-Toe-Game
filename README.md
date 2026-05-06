@@ -18,6 +18,4 @@ A simple Tic Tac Toe game built using HTML, CSS, and JavaScript.
 
 [Click here](https://gauravpareta-101.github.io/Tic-Tac-Toe-Game/)
 
-## 📸 Screenshot
 
-(Add a screenshot here later)
